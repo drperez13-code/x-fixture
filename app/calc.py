@@ -6,4 +6,5 @@ def add(a, b):
 
 
 def div(a, b):
-    return a / b
+    """Return a divided by b, rounded down to a whole number."""
+    return int(a // b)
