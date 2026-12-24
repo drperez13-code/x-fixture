@@ -2,7 +2,8 @@
 
 
 def add(a, b):
-    return a + b
+    """Return the sum of a and b as a string."""
+    return str(a + b)
 
 
 def div(a, b):
