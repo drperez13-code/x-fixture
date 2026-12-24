@@ -10,6 +10,10 @@ class Calc(unittest.TestCase):
     def test_div(self):
         self.assertEqual(calc.div(7, 2), 3.5)
 
+    def test_square(self):
+        self.assertEqual(calc.square(4), 16)
+        self.assertEqual(calc.square(-3), 9)
+
 
 class Parse(unittest.TestCase):
     def test_simple(self):
