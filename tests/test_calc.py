@@ -10,6 +10,10 @@ class Calc(unittest.TestCase):
     def test_div(self):
         self.assertEqual(calc.div(7, 2), 3.5)
 
+    def test_div_rounds_to_two_places(self):
+        self.assertEqual(calc.div(1, 3), 0.33)
+        self.assertEqual(calc.div(2, 3), 0.67)
+
 
 class Parse(unittest.TestCase):
     def test_simple(self):
